@@ -1,6 +1,6 @@
 ---
 title: Event summary report in my first year at Aston University
-summary: I have coordinated, supported, and led a diverse portfolio of 24 events. This selected list highlights 11 research-focused activity.
+summary: I have coordinated, supported, and led a diverse portfolio of 24 events. This selected list highlights 11 research-focused activity across the School of Medicine, Health and Life Sciences
 date: 2026-12-29
 authors:
   - admin
@@ -16,9 +16,13 @@ focal_point: "top"
 
 ## 1. Executive Overview:
 
-Across the academic period spanning June through April, I have coordinated, supported, and led a diverse portfolio of events. This selected list highlights 11 events, including School-wide, ceremonial, careers, and Research & Enterprise events across MPB and the expanded MHLS School. Operating with a high-quality professional service approach, I consistently managed competing priorities, stakeholder expectations, and tight deadlines. From intimate cross-departmental networking sessions to large-scale School Meetings and Festive Lunch celebrations hosting 130 staff members, as well as high-profile visits.
+Across the academic period spanning June through April, I have coordinated, supported, and led a diverse portfolio of events. This selected list highlights 11 events, including School-wide, ceremonial, careers, and Research & Enterprise events across MPB and the expanded School of Medicine, Health and Life Sciences (MHLS).
+
+Operating with a high-quality professional service approach, I consistently managed competing priorities, stakeholder expectations, and tight deadlines. From intimate cross-departmental networking sessions to large-scale School Meetings and Festive Lunch celebrations hosting 130 staff members, as well as high-profile visits.
 
 ## 2. Event Delivery Timeline 
+
+I have coordinated, supported, and led a variety of events across the School: 
 
 <div style="display: flex; justify-content: center;">
   <figure style="text-align: center;">
