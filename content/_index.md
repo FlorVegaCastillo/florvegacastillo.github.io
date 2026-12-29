@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download Resume
-        url: uploads/FlorVega-Resume2026-NEW.pdf
+        url: uploads/FlorVega-Resume-NEW.pdf
 
     design:
       css_class: dark
