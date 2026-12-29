@@ -41,9 +41,9 @@ profiles:
 
 interests:
   - Multiplatform Communication
-  - Higher Education Student Affairs
-  - Effective Outreach Techniques
-  - Engaging Content Development
+  - Higher Education Student Support
+  - Effective Community-Building
+  - Research Culture Development
   - Leadership Development
     
 education:
