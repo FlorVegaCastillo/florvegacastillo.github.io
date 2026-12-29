@@ -27,7 +27,7 @@ Across the academic period spanning June through April, I have coordinated, supp
   </figure>
 </div>
 
-
+3.Master Events Matrix
 <style>
 .event-table {
   --bg1: #F5F0F7;
@@ -206,5 +206,14 @@ html[data-mode="dark"] .event-table {
 </table>
 </div>
 
+You can find more information about these and other events on [my LinkedIn profile](https://www.linkedin.com/in/flor-vega-castillo/). 
 
-Find this and other posts on [my LinkedIn profile](https://www.linkedin.com/in/flor-vega-castillo/) and share your thoughts. 
+4.Professional Service Approach & Core Competencies
+
+End-to-End Logistics: Room booking, catering, signage, certificates, and hybrid event delivery.
+
+Communications & Design: Flyers/posters, newsletters, LinkedIn engagement, and registration monitoring tools.
+
+Stakeholder Management: Supporting the Executive Dean, Directors, Research Culture Lead, and VIP guests.
+
+Priority & Deadline Control: High-quality professional service delivering concurrent events on schedule.
