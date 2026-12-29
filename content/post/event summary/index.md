@@ -1,6 +1,6 @@
 ---
 title: Event summary report in my first year at Aston University
-summary: I have coordinated, supported, and led a diverse portfolio of 24 events. This selected list of 11 highlights research-focused activity.
+summary: I have coordinated, supported, and led a diverse portfolio of 24 events. This selected list highlights 11 research-focused activity.
 date: 2026-12-29
 authors:
   - admin
@@ -22,7 +22,7 @@ Across the academic period spanning June through April, I have coordinated, supp
 
 <div style="display: flex; justify-content: center;">
   <figure style="text-align: center;">
-    <img src="a.JPG" alt="figure" width="60%" style="margin-left: auto; margin-right: auto; display: block;">
+    <img src="a.JPG" alt="figure" width="90%" style="margin-left: auto; margin-right: auto; display: block;">
     <figcaption> Selected list event timeline. </figcaption>
   </figure>
 </div>
