@@ -14,20 +14,20 @@ featured: true
 focal_point: "top"
 ---
 
-1.Executive Overview:
+## 1.Executive Overview:
 
 Across the academic period spanning June through April, I have coordinated, supported, and led a diverse portfolio of events. This selected list highlights 11 events, including School-wide, ceremonial, careers, and Research & Enterprise events across MPB and the expanded MHLS School. Operating with a high-quality professional service approach, I consistently managed competing priorities, stakeholder expectations, and tight deadlines. From intimate cross-departmental networking sessions to large-scale School Meetings and Festive Lunch celebrations hosting 130 staff members, as well as high-profile visits.
 
-2.Event Delivery Timeline 
+## 2.Event Delivery Timeline 
 
 <div style="display: flex; justify-content: center;">
   <figure style="text-align: center;">
     <img src="a.JPG" alt="figure" width="90%" style="margin-left: auto; margin-right: auto; display: block;">
-    <figcaption> Selected list event timeline. </figcaption>
+    <figcaption> Research culture focus event timeline. </figcaption>
   </figure>
 </div>
 
-3.Master Events Matrix
+## 3.Master Events Matrix
 <style>
 .event-table {
   --bg1: #F5F0F7;
@@ -208,12 +208,12 @@ html[data-mode="dark"] .event-table {
 
 You can find more information about these and other events on [my LinkedIn profile](https://www.linkedin.com/in/flor-vega-castillo/). 
 
-4.Professional Service Approach & Core Competencies
+## 4.Professional Service Approach & Core Competencies
 
-End-to-End Logistics: Room booking, catering, signage, certificates, and hybrid event delivery.
+**End-to-End Logistics:** Room booking, catering, signage, certificates, and hybrid event delivery.
 
-Communications & Design: Flyers/posters, newsletters, LinkedIn engagement, and registration monitoring tools.
+**Communications & Design:** Flyers/posters, newsletters, LinkedIn engagement, and registration monitoring tools.
 
-Stakeholder Management: Supporting the Executive Dean, Directors, Research Culture Lead, and VIP guests.
+**Stakeholder Management:** Supporting the Executive Dean, Directors, Research Culture Lead, and VIP guests.
 
-Priority & Deadline Control: High-quality professional service delivering concurrent events on schedule.
+**Priority & Deadline Control:** High-quality professional service delivering concurrent events on schedule.
