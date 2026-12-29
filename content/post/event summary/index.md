@@ -30,6 +30,7 @@ I have coordinated, supported, and led a variety of events across the School:
     <figcaption> Research culture focus event timeline. </figcaption>
   </figure>
 </div>
+
 ## 3. Master Events Matrix
 <style>
 .event-table {
